@@ -1,0 +1,1 @@
+Dont learn js in 2025, it might just be a complete waste of time and resources. Do something else!
